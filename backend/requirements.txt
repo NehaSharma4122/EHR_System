@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+motor
+pydantic
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+python-dotenv
+pytesseract     # For OCR
+Pillow    
+cohere
+scikit-learn
+PyMuPDF         # ADD THIS for PDF processing
+python-docx

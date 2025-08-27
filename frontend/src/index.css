@@ -1,0 +1,51 @@
+/* src/index.css */
+:root {
+  /* Font & Text Colors */
+  --font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --text-dark: #1a2a4d;
+  --text-light: #707b8e;
+
+  /* Brand Colors */
+  --primary-blue: #4d77ff;
+  --primary-blue-dark: #3a66f0;
+
+  /* Background & Borders */
+  --background-light: #ffffff;
+  --border-gray: #e8e8e8;
+  --error-color: #e24a4a;
+}
+
+/* Global Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background-light);
+  /* background-color: antiquewhite; */
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+#root {
+  max-width: 100%;
+  padding: 0;
+  text-align: center;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-dark);
+  font-weight: 800;
+  font-size: 20px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-blue);
+}
